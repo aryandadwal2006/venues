@@ -80,3 +80,10 @@ The Days to next active deadline field is positive for future actionable submiss
 ## Audit status
 
 The 2026-11-16 refresh is documented in AUDIT_LOG.md. It verified the official pages listed there but did not complete a page-by-page audit of all 96 conference CFP/travel-support sources and all 73 journal author pages. Unchecked rows retain prior last-checked dates or TBA; this refresh is explicitly partial.
+
+
+## Latest audit — 2026-12-07
+
+A partial official-source refresh is recorded in [AUDIT_LOG.md](AUDIT_LOG.md). ICML 2027's official CFP is now published with abstract and full-paper deadlines on January 14 and January 22, 2027 (11:59 PM AoE). FAccT 2027's revision/rebuttal deadline is January 28, 2027 (11:59 PM AoE). OSDI 2027's full-paper deadline is December 8, 2026 at 5:59 PM EST. The audit did not complete all 96 conference, 73 journal and travel-support source checks.
+
+The refreshed workbook was attached separately in ChatGPT. It remains absent from GitHub main; do not treat the repository XLSX path as updated. The prior Library workbook was used as the base, and its manual priority, paper-status and project fields were preserved.
