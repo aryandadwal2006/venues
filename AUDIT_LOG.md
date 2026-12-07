@@ -69,3 +69,29 @@
 ### Travel-grant correction — 2026-11-16
 
 SIGIR 2027's official homepage confirms named, fully-funded travel grants for students and researchers. The workbook now records Yes, with application deadline TBA; the official registration/support page still lists the student support and travel-award details as TBA. Sources: https://sigir2027.org/ and https://sigir2027.org/pages/attend-support.
+
+
+## 2026-12-07 — Monday refresh (partial official-source audit)
+
+### Workbook refresh
+- Retrieved the prior user-maintained workbook from the Library because the canonical XLSX is absent from GitHub main. Preserved all six required sheets: Dashboard, Deadline Tracker, Venue Directory, Journal Tracker, Read Me and AI-Only.
+- Preserved the 169-entry Venue Directory and 38 canonical AI-Only identities across 12 configured groups; AI-Only remains 66 cycle/journal rows with cross-listed group memberships and aliases deduplicated.
+- Added the missing ICML 2027 cycle row to Deadline Tracker and refreshed ICML 2027 dates in both tracker views. Added the missing Extended abstract deadline, Special track deadline, Deadline status and Official venue URL columns to Deadline Tracker. Recomputed Days to next active deadline and sorted both deadline views by actionable milestones, followed by undated cycles and archived cycles.
+- Preserved existing My priority, My paper status and My paper / project fields. Travel grant values remain TBA unless cycle-specific official evidence was available in the workbook; no new grant programme was verified in this limited audit.
+- The refreshed XLSX is attached in ChatGPT. It is not committed to GitHub main because the GitHub binary-write path was not available through the current file operation. The canonical repository XLSX path remains absent and must not be treated as updated.
+
+### Official-source changes verified
+- **ICML 2027:** official CFP now published. Abstract deadline Jan 14, 2027 at 11:59 PM AoE; full paper Jan 22, 2027 at 11:59 PM AoE; submission opens Jan 8; final decisions May 3; conference Jul 31–Aug 6 in Rio de Janeiro. No separate supplementary-material deadline. CFP lists “Datasets, Evaluations and Benchmarks” as a contribution type, not a separately named track. Suggested OpenReview account creation by Dec 31 is advisory, not a submission milestone. Source: https://icml.cc/Conferences/2027/CallForPapers
+- **OSDI 2027:** official CFP confirms abstract registration Dec 1 and complete paper Dec 8, 2026 at 5:59 PM EST; final papers Jun 3, 2027; conference Jul 7–9 in Baltimore. Source: https://www.usenix.org/conference/osdi27/call-for-papers
+- **FAccT 2027:** official CFP confirms first-round decisions Dec 22, 2026; revision/rebuttal due Jan 28, 2027 at 11:59 PM AoE; final decisions Mar 23; conference Jun 21–24. Abstract Oct 27 and paper Nov 3 are past. Source: https://facctconference.org/2027/cfp.html
+- **NSDI 2027:** official CFP confirms fall-cycle decision notification Dec 8, 2026 and final paper files Mar 4, 2027; conference May 11–13 in Providence. Submission dates for the fall cycle have passed. Source: https://www.usenix.org/conference/nsdi27/call-for-papers
+- **SIGMETRICS 2027:** official CFP confirms a winter cycle with abstract Jan 4 and paper Jan 11, 2027 at 23:59 AoE. The Dec 9, 2026 item is a decision notification, not an eligible reminder milestone. Source: https://www.sigmetrics.org/sigmetrics2027/pages/cfp.html
+
+### Reminder review
+- Checked the reminder ledger against the published Dec 9, 2026 date. No confirmed tracked submission, response, camera-ready or travel-grant application milestone due Dec 9 was found in the sources checked. SIGMETRICS has a decision notification on Dec 9, which is explicitly excluded from reminders.
+- OSDI's Dec 8 full-paper deadline is already one calendar day away on this audit date. Its two-calendar-day reminder date was Dec 6 and is present in reminder-log.csv; no late duplicate alert was generated.
+
+### Incomplete checks
+- This is not a complete page-by-page audit of all 96 tracked conference venues, all 73 journal targets or every cycle-specific travel-support page. Official-source checks in this run focused on ICML, OSDI, FAccT, NSDI and SIGMETRICS, plus the deadline-window scan. Unchecked rows retain their existing values or TBA; no prior-year dates were carried forward.
+- No travel-grant status was changed to Yes or No in this partial pass. Continue using TBA where a current-cycle official grant source has not been verified.
+- The repository workbook is still absent from main. The attached workbook is a refreshed local artifact only; no GitHub XLSX change is claimed.
