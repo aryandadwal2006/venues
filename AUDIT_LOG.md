@@ -95,3 +95,15 @@ SIGIR 2027's official homepage confirms named, fully-funded travel grants for st
 - This is not a complete page-by-page audit of all 96 tracked conference venues, all 73 journal targets or every cycle-specific travel-support page. Official-source checks in this run focused on ICML, OSDI, FAccT, NSDI and SIGMETRICS, plus the deadline-window scan. Unchecked rows retain their existing values or TBA; no prior-year dates were carried forward.
 - No travel-grant status was changed to Yes or No in this partial pass. Continue using TBA where a current-cycle official grant source has not been verified.
 - The repository workbook is still absent from main. The attached workbook is a refreshed local artifact only; no GitHub XLSX change is claimed.
+
+
+## 2026-12-09 — Daily deadline and reminder check
+
+### Verified milestone
+- **ISCA 2027 Industry Track:** full-paper deadline is December 13, 2026 at 11:59 PM AoE (UTC-12). The official ISCA CFP distinguishes this from the main-track deadline (Nov 16, 2026) and gives the industry-track abstract deadline as Dec 6, 2026. Source: https://iscaconf.org/isca2027/submit/callforpapers.php
+- A two-calendar-day reminder was issued on Dec 9 for the Dec 13 industry-track full-paper deadline. The exact milestone key was added to reminder-log.csv to suppress duplicates.
+
+### Other checks
+- The current workbook file is still absent from GitHub main. The attached six-sheet workbook remains a separate local artifact and was not modified or committed in this daily reminder pass.
+- A scan of the workbook's confirmed actionable milestones found no other tracked submission/response/travel-grant deadline dated Dec 11, 2026. Decision notifications and conference dates are excluded from reminders.
+- This daily pass is not a complete weekly audit of all 96 conference CFP/travel pages and 73 journal author pages. Unchecked dates and travel-support statuses remain as recorded/TBA; no prior-year dates were inferred.
