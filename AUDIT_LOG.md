@@ -107,3 +107,15 @@ SIGIR 2027's official homepage confirms named, fully-funded travel grants for st
 - The current workbook file is still absent from GitHub main. The attached six-sheet workbook remains a separate local artifact and was not modified or committed in this daily reminder pass.
 - A scan of the workbook's confirmed actionable milestones found no other tracked submission/response/travel-grant deadline dated Dec 11, 2026. Decision notifications and conference dates are excluded from reminders.
 - This daily pass is not a complete weekly audit of all 96 conference CFP/travel pages and 73 journal author pages. Unchecked dates and travel-support statuses remain as recorded/TBA; no prior-year dates were inferred.
+
+## 2026-12-10 — Daily deadline and reminder check
+
+### Verified milestone
+- **AAAI-27 Main Technical Track:** camera-ready files are due **December 14, 2026**. AAAI's Paper Publication and Conference Attendance page explicitly states that accepted main-track papers must submit camera-ready files by Dec 14. The author-kit timetable gives the deadline timezone as AoE (UTC-12); it does not state a specific clock time alongside the camera-ready item. Source: https://aaai.org/conference/aaai/aaai-27/paper-publication-and-conference-attendance/ (also https://aaai.org/conference/aaai/aaai-27/submission-instructions/).
+- A two-calendar-day reminder was issued on Dec 10 for the Dec 14 camera-ready milestone. The key was added to reminder-log.csv.
+- The submission-instructions timetable visually strikes through the Dec 14 camera-ready line, but the same official AAAI author kit's paper-publication section explicitly retains Dec 14 as the due date. The latter is used as the direct deadline statement; no clock time is invented.
+
+### Other checks and limitations
+- The GitHub canonical workbook path remains absent from main. The prior Library workbook was inspected for near-term milestones; it has six required sheets, but its Deadline Tracker currently has 24 columns and lacks separate extended-abstract, special-track, deadline-status and official-venue-URL fields required by the current schema. No workbook change was made in this daily pass.
+- The workbook's near-term scan found no other confirmed eligible actionable milestone due Dec 12, 2026. Decision notifications and conference dates remain excluded.
+- This was a daily deadline-window scan, not the full Monday audit of all conference CFP/travel-support pages and all journal author instructions. Unchecked sources and travel-grant statuses remain unverified/TBA; no prior-year dates were carried forward.
