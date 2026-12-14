@@ -119,3 +119,22 @@ SIGIR 2027's official homepage confirms named, fully-funded travel grants for st
 - The GitHub canonical workbook path remains absent from main. The prior Library workbook was inspected for near-term milestones; it has six required sheets, but its Deadline Tracker currently has 24 columns and lacks separate extended-abstract, special-track, deadline-status and official-venue-URL fields required by the current schema. No workbook change was made in this daily pass.
 - The workbook's near-term scan found no other confirmed eligible actionable milestone due Dec 12, 2026. Decision notifications and conference dates remain excluded.
 - This was a daily deadline-window scan, not the full Monday audit of all conference CFP/travel-support pages and all journal author instructions. Unchecked sources and travel-grant statuses remain unverified/TBA; no prior-year dates were carried forward.
+
+
+## 2026-12-14 — Monday refresh (partial official-source audit)
+
+### Workbook and inventory
+- Reconstructed the six-sheet workbook from the latest user Library artifact because `AI_Research_Venue_Tracker_AI_Only_Final.xlsx` is absent from GitHub main. Preserved the 169-entry Venue Directory, 96-conference / 73-journal inventory, 38 canonical AI-Only identities across 12 groups, aliases, and existing user-managed Priority, My paper status, and My paper / project values.
+- Added the missing schema fields to Deadline Tracker and AI-Only: separate extended-abstract deadline, special-track deadline, deadline status, and official venue URL. Added Yes/No/TBA validation to both travel-grant columns. Retained six required worksheets.
+- Added the missing ICML 2027 row to Deadline Tracker and populated the existing AI-Only ICML 2027 row. Both now show abstract Jan 14 and full paper Jan 22, 2027 at 11:59 PM AoE. Suggested OpenReview account creation by Dec 31 is advisory, not a submission deadline. The CFP calls Datasets, Evaluations and Benchmarks a contribution type, not a distinct track. Source: https://icml.cc/Conferences/2027/CallForPapers
+- WSDM 2027: official conference page confirms SIGIR Student Travel Grants for student authors of accepted Main or Findings papers, in-person presentation, and SIGIR student membership. Support is USD 1,200 travel/accommodation reimbursement plus a student registration waiver. Application deadline Nov 21, 2026, 11:59 PM AoE. The same page gives author registration deadline Dec 17, 2026, 11:59 PM AoE. Travel grant status set to Yes; deadline recorded. Source: https://wsdm-conference.org/2027/sigir-travel-grant.html
+- Re-sorted Deadline Tracker and AI-Only by actionable submission/response/travel-grant deadlines; retained undated cycles and expired history. The workbook was validated to contain all six required sheets, 169 directory entries and 38 AI-Only canonical identities.
+
+### Reminder review
+- No eligible tracked milestone due Dec 16, 2026 was found in the workbook scan. ICLR 2027 final decisions are Dec 16, but decisions are explicitly excluded from reminders.
+- WSDM 2027 author registration is due Dec 17, 2026 at 11:59 PM AoE; its two-calendar-day reminder date is Dec 15, 2026. No reminder is sent early. The reminder ledger is unchanged in this run.
+
+### Incomplete checks and repository status
+- This was a partial audit, not a complete official-source audit of all 96 conference CFP/travel-support pages and all 73 journal author/submission pages. Only the ICML, WSDM and ICLR 2027 official pages were freshly checked for this pass; unchecked rows retain prior data or TBA, and no prior-year dates were inferred.
+- Configuration metadata currently contains 64 detailed venue objects while declaring 96 conference abbreviations and 73 journal abbreviations; the workbook Venue Directory remains the 169-entry authoritative full-name inventory. The separate `specialist_journal_abbreviations` array contains 44 entries, while `tracked_journal_abbreviations` contains 73. No venues were dropped or silently reconciled.
+- The refreshed workbook is attached separately. GitHub main still lacks the XLSX path; the binary workbook could not be committed through the available GitHub file-write operation in this run. No repository XLSX change is claimed. Text audit updates are committed separately when verified.
