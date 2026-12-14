@@ -87,3 +87,10 @@ The 2026-11-16 refresh is documented in AUDIT_LOG.md. It verified the official p
 A partial official-source refresh is recorded in [AUDIT_LOG.md](AUDIT_LOG.md). ICML 2027's official CFP is now published with abstract and full-paper deadlines on January 14 and January 22, 2027 (11:59 PM AoE). FAccT 2027's revision/rebuttal deadline is January 28, 2027 (11:59 PM AoE). OSDI 2027's full-paper deadline is December 8, 2026 at 5:59 PM EST. The audit did not complete all 96 conference, 73 journal and travel-support source checks.
 
 The refreshed workbook was attached separately in ChatGPT. It remains absent from GitHub main; do not treat the repository XLSX path as updated. The prior Library workbook was used as the base, and its manual priority, paper-status and project fields were preserved.
+
+
+## Latest audit — 2026-12-14
+
+A partial official-source refresh is recorded in [AUDIT_LOG.md](AUDIT_LOG.md). ICML 2027's official CFP confirms abstract submission on January 14 and full-paper submission on January 22, 2027, both at 11:59 PM AoE. WSDM 2027's official page confirms SIGIR student travel grants (application deadline November 21, 2026, 11:59 PM AoE) and author registration by December 17, 2026, 11:59 PM AoE. The December 17 author-registration milestone has a two-calendar-day reminder date of December 15.
+
+The canonical XLSX remains absent from GitHub main. The refreshed six-sheet workbook is attached separately in ChatGPT; the binary workbook was not committed in this run. This was not a complete audit of all 96 conference CFP/travel-support pages and 73 journal author pages. See AUDIT_LOG.md for exact scope, sources and configuration-count discrepancies.
