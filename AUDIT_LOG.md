@@ -145,3 +145,22 @@ SIGIR 2027's official homepage confirms named, fully-funded travel grants for st
 - **SIGIR 2027:** official full-paper CFP confirms abstract Jan 14 and full paper Jan 21, 2027, AoE. It adds Agentic IR and Information Access through Generative AI as named topic areas. Source: https://sigir2027.org/pages/submit-full.html
 - **IJCAI 2027:** official CFP reconfirmed abstract Jan 4 and full paper Jan 11, 2027 at 23:59 AoE; main event Aug 7–13 in Kyoto with satellite Aug 15–17 in Hengqin. Source: https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/
 - The workbook was corrected to separate ACL's ARR submission from its later conference commitment, correct the main-conference dates, and record the official Findings pathway. SIGIR and IJCAI current CFP links and verification dates were refreshed.
+
+
+## 2026-12-21 — Monday refresh (partial official-source audit)
+
+### Verified conference dates and travel support
+- **IJCAI 2027:** official conference page confirms abstract submission January 4 and full paper January 11, 2027, both 23:59 AoE (UTC−12). Source: https://2027.ijcai.org/ (main-track CFP: https://2027.ijcai.org/ijcai-2027-call-for-papers-main-track/)
+- **ICML 2027:** official CFP confirms abstract January 14 and full paper January 22, 2027, 23:59 AoE. Datasets, Evaluations and Benchmarks is described as a contribution type, not a separate deadline-bearing track. Source: https://icml.cc/Conferences/2027/CallForPapers
+- **SIGIR 2027:** official full-paper CFP confirms abstract January 14 and full paper January 21, 2027, AoE. Source: https://sigir2027.org/pages/submit-full.html
+- **EACL 2027 student support:** official SRW grants page confirms grants for full-time students, including registration subsidy and possible travel/accommodation reimbursement subject to funds. The SRW grant deadline is January 21, 2027 at 23:59 AoE. Separate Diversity & Inclusion Subsidies and Student Volunteer Grant deadlines are January 10, 2027 at 23:59 AoE. Source: https://2027.eacl.org/calls/srw-grants/
+- **IEEE CAI 2027:** official important-dates page confirms special-session/tutor proposal deadline February 24, paper deadline March 31, rebuttal July 7, final paper August 11 and author registration August 25, all 23:59 AoE. This venue is not currently in the configured 96-conference inventory, so it was not added. Source: https://cai.ieee.org/2027/author-information/important-dates/
+
+### Reminder review
+- The current date is December 21. No eligible milestone dated December 23, 2026 was confirmed in the official pages checked for this run. No notification was issued and reminder-log.csv was not changed.
+- EACL's January 10 and January 21 student-support deadlines are future eligible milestones. Their two-calendar-day reminder dates are January 8 and January 19, 2027 respectively. The schemes have different scope; the SRW grant is limited and travel/accommodation reimbursement depends on available funds.
+
+### Incomplete checks and inventory discrepancy
+- This was a partial audit, not the required complete page-by-page review of all configured conference CFP/travel-support sources and all 73 journal author pages. Only the named official sources above plus prior verified dates in earlier audit entries were considered. No dates or grant statuses were inferred from prior years.
+- tracker-config.json contains 64 detailed venue objects (35 conferences and 29 journals) while its declared scope metadata specifies 96 conferences and 73 journals. The 169-entry workbook Venue Directory remains the authoritative full-name inventory. This discrepancy is unresolved; no scope entries were removed or silently synthesized in the configuration.
+- The GitHub canonical XLSX remains absent from main. A refreshed local workbook is attached separately in ChatGPT. Its existing manual fields and 169-entry Venue Directory were retained; schema columns were added, and the three refreshed main-track deadlines above were recorded. The workbook binary was not committed to GitHub in this run.
