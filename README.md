@@ -96,3 +96,10 @@ A partial official-source refresh is recorded in [AUDIT_LOG.md](AUDIT_LOG.md). I
 The canonical XLSX remains absent from GitHub main. The refreshed six-sheet workbook is attached separately in ChatGPT; the binary workbook was not committed in this run. This was not a complete audit of all 96 conference CFP/travel-support pages and 73 journal author pages. See AUDIT_LOG.md for exact scope, sources and configuration-count discrepancies.
 
 The December 14 refresh also reconfirmed IJCAI 2027 (abstract Jan 4; full paper Jan 11, AoE), SIGIR 2027 (abstract Jan 14; full paper Jan 21, AoE), and ACL 2027's ARR submission/commitment sequence. ACL's Jan 4 date is ARR review submission, not conference commitment; its official CFP confirms automatic Findings consideration and a March 15 conference commitment deadline. See the dated audit log for the corrected August 20–22 main-conference dates and full milestone sequence.
+
+
+## Latest audit — 2026-12-21
+
+A partial official-source refresh is recorded in [AUDIT_LOG.md](AUDIT_LOG.md). IJCAI 2027 abstract/full-paper deadlines are January 4/11 (23:59 AoE); ICML 2027 abstract/full-paper deadlines are January 14/22 (23:59 AoE); SIGIR 2027 abstract/full-paper deadlines are January 14/21 (AoE). EACL 2027's official SRW grant deadline is January 21, 2027 (23:59 AoE), with separate student volunteer and diversity subsidy deadlines on January 10. The December 23 reminder-window check found no confirmed eligible milestone among the sources checked.
+
+This is not a complete audit of the full configured conference and journal inventory. tracker-config.json currently contains 64 detailed venue objects despite declared coverage of 96 conferences and 73 journals; the 169-entry workbook Venue Directory remains authoritative. The canonical XLSX is still absent from GitHub main. A local refreshed workbook was attached separately; no binary workbook commit is claimed. See AUDIT_LOG.md for source links and limitations.
