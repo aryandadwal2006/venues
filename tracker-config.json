@@ -1274,10 +1274,10 @@
     ]
   },
   "maintenance": {
-    "last_audit_date": "2026-11-16",
+    "last_audit_date": "2026-12-28",
     "last_audit_status": "partial",
     "audit_log_path": "AUDIT_LOG.md",
-    "workbook_refresh_date": "2026-11-16",
-    "audit_note": "The official-source refresh was partial. See AUDIT_LOG.md; full per-venue CFP, travel-support and journal-author-page checks remain incomplete."
+    "workbook_refresh_date": "2026-12-28",
+    "audit_note": "Partial official-source refresh on 2026-12-28. Verified IJCAI, ACL, ICML, UAI, COLT, AISTATS, EACL and AAAI 2027 milestones/travel support. Full page-by-page review of all 96 conference CFP/travel pages and 73 journal author pages remains incomplete. The 169-entry workbook Venue Directory remains authoritative; config currently has 64 detailed venue objects, a known inventory discrepancy."
   }
 }
