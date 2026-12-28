@@ -179,7 +179,7 @@ SIGIR 2027's official homepage confirms named, fully-funded travel grants for st
 - **EACL 2027 travel support:** the SRW grant is for full-time students and provides registration subsidy plus possible travel/accommodation support subject to funds; application deadline January 21, 2027, 23:59 AoE. Separate DEI subsidy and student-volunteer application deadlines are January 10, 2027, 23:59 AoE. Sources: https://2027.eacl.org/calls/srw-grants/ ; https://2027.eacl.org/calls/d-i-subsidies/ ; https://2027.eacl.org/
 
 ### Reminder-window review
-- The workbook and the official pages checked were scanned for eligible milestones dated January 1, 2027 (the date whose two-calendar-day reminder would fall on December 30, 2026). No confirmed eligible submission, response, camera-ready, fixed paper-track, or travel-grant milestone on January 1 was found. No reminder was issued and reminder-log.csv remains unchanged.
+- The workbook and official pages checked were scanned for eligible milestones dated December 30, 2026 (the date whose two-calendar-day reminder falls on December 28, 2026). No confirmed eligible tracked submission, response, camera-ready, fixed paper-track, or travel-grant milestone on December 30 was found. No reminder was issued and reminder-log.csv remains unchanged.
 - EACL's December 30 call for Birds-of-a-Feather proposals is an event proposal, not a paper submission or confirmed fixed special-track paper deadline, so it is not treated as an eligible tracker reminder.
 - EACL's January 10 support deadlines have reminder date January 8; its January 21 SRW grant deadline has reminder date January 19. These were not due for notification on December 28.
 

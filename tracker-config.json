@@ -1278,6 +1278,6 @@
     "last_audit_status": "partial",
     "audit_log_path": "AUDIT_LOG.md",
     "workbook_refresh_date": "2026-12-28",
-    "audit_note": "Partial official-source refresh on 2026-12-28. Verified IJCAI, ACL, ICML, UAI, COLT, AISTATS, EACL, AAAI, SIGIR, ISMB/ECCB and FAccT 2027 milestones/travel support. Full page-by-page review of all 96 conference CFP/travel pages and 73 journal author pages remains incomplete. The 169-entry workbook Venue Directory remains authoritative; config currently has 64 detailed venue objects, a known inventory discrepancy."
+    "audit_note": "Partial official-source refresh on 2026-12-28. Verified IJCAI, ACL, ICML, UAI, COLT, AISTATS, EACL, AAAI, SIGIR, ISMB/ECCB and FAccT 2027 milestones/travel support. Full page-by-page review of all 96 conference CFP/travel pages and 73 journal author pages remains incomplete. The 169-entry workbook Venue Directory remains authoritative; config currently has 64 detailed venue objects, a known inventory discrepancy. Reminder-window review on Dec 28 found no eligible tracked milestone due Dec 30; the EACL BoF event-proposal call is not a paper track, and ICME 2027 is outside the configured 169-venue inventory."
   }
 }
